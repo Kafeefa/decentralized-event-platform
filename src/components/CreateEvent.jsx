@@ -13,23 +13,25 @@ function CreateEvent({ addEvent }) {
   };
 
   return (
-    <div>
-      <input
-        type="text"
-        placeholder="Event title"
-        value={title}
-        onChange={(e) => setTitle(e.target.value)}
-      />
+  <div style={{ textAlign: "center" }}>
+    <input
+      type="text"
+      placeholder="Event title"
+      value={title}
+      onChange={(e) => setTitle(e.target.value)}
+    />
 
-      <input
-        type="date"
-        value={date}
-        onChange={(e) => setDate(e.target.value)}
-      />
+    <input
+      type="date"
+      value={date}
+      onChange={(e) => setDate(e.target.value)}
+    />
 
-      <button onClick={handleSubmit}>Add Event</button>
-    </div>
-  );
+    <br />
+
+    <button onClick={handleSubmit}>Add Event</button>
+  </div>
+);
 }
 
 export default CreateEvent;

@@ -12,27 +12,35 @@ function App() {
   };
 
   return (
-    <div>
+    <div className="container">
       <Navbar />
 
       {/* FIRST SCREEN */}
       {view === "" && (
-        <div>
-          <h2>What do you want to do?</h2>
-          <button onClick={() => setView("create")}>
-            Create Event
-          </button>
-          <button onClick={() => setView("register")}>
-            Register for Event
-          </button>
-        </div>
-      )}
+  <div style={{ textAlign: "center", marginTop: "60px" }}>
+    <h2>What do you want to do?</h2>
+
+    <div>
+      <button onClick={() => setView("create")}>
+        ➕ Create Event
+      </button>
+
+      <button onClick={() => setView("register")}>
+        📝 Register for Event
+      </button>
+    </div>
+  </div>
+)}
 
       {/* CREATE EVENT SCREEN */}
       {view === "create" && (
         <div>
-          <button onClick={() => setView("")}>⬅ Back</button>
-
+<button 
+  onClick={() => setView("")}
+  style={{ background: "#e5e7eb", color: "#111", marginBottom: "10px" }}
+>
+  ⬅ Back
+</button>
           <h2>Create Event</h2>
           <CreateEvent addEvent={addEvent} />
 
@@ -50,8 +58,12 @@ function App() {
       {/* REGISTER SCREEN */}
       {view === "register" && (
         <div>
-          <button onClick={() => setView("")}>⬅ Back</button>
-
+      <button 
+        onClick={() => setView("")}
+        style={{ background: "#e5e7eb", color: "#111", marginBottom: "10px" }}
+      >
+      ⬅ Back
+      </button>
           <h2>Register for Event</h2>
 
           {events.length === 0 ? (
@@ -66,5 +78,4 @@ function App() {
     </div>
   );
 }
-
-export default App;
+  export default App;

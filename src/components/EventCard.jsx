@@ -1,8 +1,12 @@
 function EventCard({ event }) {
   return (
-    <div>
+    <div className="card">
       <h3>{event.title}</h3>
-      <p>{event.date}</p>
+      <p>📅 {event.date}</p>
+
+      <button style={{ marginTop: "10px" }}>
+        Register
+      </button>
     </div>
   );
 }
