@@ -1,0 +1,28 @@
+{
+  "name": "blockchain-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kafeefa/decentralized-event-platform.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Kafeefa/decentralized-event-platform/issues"
+  },
+  "homepage": "https://github.com/Kafeefa/decentralized-event-platform#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.7",
+    "@types/node": "^22.19.17",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.3.0",
+    "typescript": "~5.8.0"
+  }
+}
